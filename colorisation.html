@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Colorisation — Obsèque</title>
+    <link rel="icon" type="image/png" href="favIcon_.png">
+    <link rel="stylesheet" href="styles.css">
+    <script src="portfolio.js" defer></script>
+</head>
+<body>
+    <a class="skip-link" href="#main">Passer au contenu</a>
+    <header class="site-header">
+        <a class="signature-link" href="index.html" aria-label="Obsèque, accueil">
+            <img src="obseque_bottom.png" alt="Obsèque">
+        </a>
+        <nav class="page-nav" aria-label="Navigation principale">
+            <a href="index.html">Accueil</a>
+            <span aria-hidden="true"> / </span>
+            <a href="direction-photo.html">Direction photo</a>
+            <span aria-hidden="true"> / </span>
+            <a href="realisation.html">Réalisation</a>
+            <span aria-hidden="true"> / </span>
+            <a href="colorisation.html" aria-current="page">Colorisation</a>
+            <span aria-hidden="true"> / </span>
+            <a href="photo.html">Photo</a>
+            <span aria-hidden="true"> / </span>
+            <a href="mailto:obseque@proton.me">Contact</a>
+        </nav>
+    </header>
+
+    <main class="page-content color-page" id="main">
+        <h1>Colorisation</h1>
+        <section class="color-project-list" aria-label="Projets de colorisation">
+            <article class="text-project color-text-project">
+                <h2>Main ouverte, poing fermé</h2>
+                <p>Réalisé par : Flavie Lessard</p>
+                <p>DP : Obsèque</p>
+                <p>~2027</p>
+            </article>
+            <article class="text-project color-text-project">
+                <h2>Send in the Clowns</h2>
+                <p>Réalisé par : Dorothée Gingras-Bernardin</p>
+                <p>DP : Lou Tremblay</p>
+                <p>~2027</p>
+            </article>
+            <article class="text-project color-text-project">
+                <h2>The Lump</h2>
+                <p>Réalisé par : Leah Elbourne-Wienstock</p>
+                <p>DP : Miko St-Martin</p>
+                <p>~2027</p>
+            </article>
+
+            <article class="color-project released-project" id="salut-dad-color">
+                <div class="color-project-copy">
+                    <h2 class="color-project-title">Salut Dad</h2>
+                    <p>Réalisé par : Obsèque</p>
+                    <p>DP : Russell Yendzio</p>
+                    <p>2026</p>
+                </div>
+                <div class="color-gallery" id="salut-dad-gallery" aria-label="Images de Salut Dad">
+                    <button class="lightbox-trigger" type="button" aria-label="Agrandir l'image 1 de Salut Dad">
+                        <img src="Salut_1.jpg" alt="Salut Dad — image 1" width="1920" height="1038" loading="lazy">
+                    </button>
+                    <button class="lightbox-trigger" type="button" aria-label="Agrandir l'image 2 de Salut Dad">
+                        <img src="Salut_2.jpg" alt="Salut Dad — image 2" width="1920" height="1038" loading="lazy">
+                    </button>
+                    <button class="lightbox-trigger" type="button" aria-label="Agrandir l'image 3 de Salut Dad">
+                        <img src="Salut_3.jpg" alt="Salut Dad — image 3" width="1920" height="1038" loading="lazy">
+                    </button>
+                    <button class="lightbox-trigger" type="button" aria-label="Agrandir l'image 4 de Salut Dad">
+                        <img src="Salut_4.jpg" alt="Salut Dad — image 4" width="1920" height="1038" loading="lazy">
+                    </button>
+                </div>
+            </article>
+
+            <article class="color-project released-project" id="yellow-door-color">
+                <div class="color-project-copy">
+                    <h2 class="color-project-title">The House With the Yellow Door</h2>
+                    <p>Réalisé par : Alicia Phommasak</p>
+                    <p>DP : Maeve Campbell</p>
+                    <p>2026</p>
+                </div>
+                <div class="color-gallery" id="yellow-door-gallery" aria-label="Images de The House With the Yellow Door">
+                    <button class="lightbox-trigger" type="button" aria-label="Agrandir l'image 1 de The House With the Yellow Door">
+                        <img src="TH_1.jpg" alt="The House With the Yellow Door — image 1" width="1920" height="1038" loading="lazy">
+                    </button>
+                    <button class="lightbox-trigger" type="button" aria-label="Agrandir l'image 2 de The House With the Yellow Door">
+                        <img src="TH_2.jpg" alt="The House With the Yellow Door — image 2" width="1920" height="1038" loading="lazy">
+                    </button>
+                    <button class="lightbox-trigger" type="button" aria-label="Agrandir l'image 3 de The House With the Yellow Door">
+                        <img src="TH_3.jpg" alt="The House With the Yellow Door — image 3" width="1920" height="1038" loading="lazy">
+                    </button>
+                    <button class="lightbox-trigger" type="button" aria-label="Agrandir l'image 4 de The House With the Yellow Door">
+                        <img src="TH_4.jpg" alt="The House With the Yellow Door — image 4" width="1920" height="1038" loading="lazy">
+                    </button>
+                </div>
+            </article>
+        </section>
+    </main>
+
+    <dialog class="lightbox" id="lightbox" aria-label="Aperçu de l'image">
+        <div class="lightbox-content">
+            <div class="lightbox-controls">
+                <button type="button" class="lightbox-previous" aria-label="Image précédente">Précédente</button>
+                <p class="lightbox-count" aria-live="polite"></p>
+                <button type="button" class="lightbox-close" aria-label="Fermer l'image">Fermer</button>
+                <button type="button" class="lightbox-next" aria-label="Image suivante">Suivante</button>
+            </div>
+            <img class="lightbox-image" src="" alt="">
+        </div>
+    </dialog>
+</body>
+</html>
