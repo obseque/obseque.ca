@@ -149,8 +149,35 @@ summary:focus-visible {
 }
 
 @media (min-width: 701px) {
+    .home-copy {
+        display: flex;
+        flex-direction: column;
+        transform: translateY(32.28px);
+    }
+
+    .home-copy::before {
+        content: "";
+        display: block;
+        order: 0;
+        flex: 0 0 40.56px;
+    }
+
+    .home-handwritten-logo {
+        order: 1;
+    }
+
+    .home-nav {
+        order: 2;
+    }
+
+    .home-contact {
+        order: 3;
+    }
+
     .home-graphic-link {
         max-width: 230px;
+        order: 4;
+        margin-top: 24px;
     }
 }
 
