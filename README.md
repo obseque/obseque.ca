@@ -20,18 +20,11 @@ Ouvrez ensuite `http://localhost:8000`. Les pages internes peuvent aussi être o
 ## Modifier les projets
 
 - **Direction photo :** ajoutez ou modifiez les entrées dans `direction-photo.html`. Chaque film est un article `.text-project`.
-- **Réalisation :** modifiez l'ordre et les crédits des `.film-row` dans `realisation.html`. Pour un film avec vidéo, mettez à jour l'URL dans les deux liens et l'adresse de sa vignette existante. Les URL déjà présentes dans le site ont été conservées.
+- **Réalisation :** modifiez l'ordre et les crédits des `.film-row` dans `realisation.html`. Pour un film avec vidéo, mettez à jour l'URL dans les deux liens et le chemin vers sa vignette locale. Les URL déjà présentes dans le site ont été conservées.
 - **Colorisation :** ajoutez les projets non publiés comme `.color-text-project`. Pour un projet publié, copiez un bloc `<article class="color-project released-project">` et associez ses quatre chemins d'images dans `.color-gallery`. La grille est visible par défaut; `portfolio.js` gère l'ouverture des images en lightbox.
 - Les crédits de **Salut Dad** apparaissent sur deux pages et doivent être gardés cohérents si vous les modifiez.
 
-Les vignettes de **Réalisation** sont des JPEG locaux dans `thumbnails/`. Les quatre originaux n'ont pas pu être téléchargés depuis cet environnement (DNS YouTube inaccessible); ajoutez les fichiers ci-dessous sans les recadrer, les réenregistrer ou les agrandir :
-
-| Fichier à ajouter | Vignette officielle |
-| --- | --- |
-| `thumbnails/salut-dad.jpg` | `https://img.youtube.com/vi/VP9nTG6Pu_M/maxresdefault.jpg` |
-| `thumbnails/bye-lorem-ipsum.jpg` | `https://img.youtube.com/vi/45ZqfHnofxI/maxresdefault.jpg` |
-| `thumbnails/le-chat-ronfle.jpg` | `https://img.youtube.com/vi/EurUbe6ZBEg/maxresdefault.jpg` |
-| `thumbnails/memento-mori-calisse.jpg` | `https://img.youtube.com/vi/u28oM7qivUE/maxresdefault.jpg` |
+Les vignettes de **Réalisation** sont les JPEG locaux suivants, référencés directement depuis la racine du dépôt : `SalutDad.jpg`, `ByeLoremIpsum.jpg`, `LeChatRonfle.jpg` et `MementoMori.jpg`. Conservez leurs fichiers originaux et leurs chemins avec la casse exacte.
 
 ## Modifier les photographies
 
