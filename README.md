@@ -21,7 +21,7 @@ Ouvrez ensuite `http://localhost:8000`. Les pages internes peuvent aussi être o
 
 - **Direction photo :** ajoutez ou modifiez les entrées dans `direction-photo.html`. Chaque film est un article `.text-project`.
 - **Réalisation :** modifiez l'ordre et les crédits des `.film-row` dans `realisation.html`. Pour un film avec vidéo, mettez à jour l'URL dans les deux liens et l'adresse de sa vignette existante. Les URL déjà présentes dans le site ont été conservées.
-- **Colorisation :** ajoutez les projets non publiés comme `.color-text-project`. Pour un projet publié, copiez un bloc `<details class="color-project released-project">`, puis associez ses quatre chemins d'images dans `.color-gallery`. Les commandes d'agrandissement et la lightbox sont gérées par `portfolio.js`.
+- **Colorisation :** ajoutez les projets non publiés comme `.color-text-project`. Pour un projet publié, copiez un bloc `<article class="color-project released-project">` et associez ses quatre chemins d'images dans `.color-gallery`. La grille est visible par défaut; `portfolio.js` gère l'ouverture des images en lightbox.
 - Les crédits de **Salut Dad** apparaissent sur deux pages et doivent être gardés cohérents si vous les modifiez.
 
 ## Modifier les photographies
@@ -37,4 +37,4 @@ La séquence explicite se trouve dans `photo.html`, dans la section `.photo-sequ
 
 ## Informations à compléter
 
-Le dépôt ne fournit pas encore l'URL, la vignette ou la durée de **Le chat ronfle et tu parles dans ton sommeil**, le nom exact de la personne à la réalisation de **The House With the Yellow Door**, ni l'URL de la chaîne YouTube OBSÈQUE. Ces informations n'ont pas été inventées. Une liste d'ordre photographique autre que la numérotation actuelle n'était pas présente non plus.
+La durée de **Le chat ronfle et tu parles dans ton sommeil** n'a pas pu être vérifiée et reste omise. L'URL de la chaîne YouTube OBSÈQUE n'est pas présente dans le dépôt. Une liste d'ordre photographique autre que la numérotation actuelle n'était pas présente non plus.

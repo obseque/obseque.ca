@@ -233,7 +233,7 @@ summary:focus-visible {
 
 .text-project p,
 .film-copy p,
-.color-project-copy > span:not(.color-project-title) {
+.color-project-copy p {
     display: block;
     font-size: var(--font-small);
     line-height: 1.8;
@@ -279,10 +279,6 @@ summary:focus-visible {
     text-underline-offset: 3px;
 }
 
-.film-row--no-thumbnail {
-    grid-template-columns: 1fr;
-}
-
 /* Colorisation */
 .color-page {
     max-width: 1040px;
@@ -302,51 +298,19 @@ summary:focus-visible {
     padding-bottom: 34px;
 }
 
-.color-summary {
-    display: flex;
-    align-items: flex-start;
-    justify-content: space-between;
-    gap: 20px;
-    cursor: pointer;
-    list-style: none;
-}
-
-.color-summary::-webkit-details-marker {
-    display: none;
-}
-
 .color-project-copy {
     display: block;
 }
 
-.gallery-toggle {
-    flex: 0 0 auto;
-    padding-top: 4px;
-    font-size: var(--font-small);
-    white-space: nowrap;
-}
-
-.gallery-toggle span {
-    display: inline-block;
-    width: 1em;
-    margin-left: 5px;
-    font-size: 0;
-    text-align: center;
-}
-
-.gallery-toggle span::after {
-    content: "+";
-    font-size: 14px;
-}
-
-.released-project[open] .gallery-toggle span::after {
-    content: "−";
+.color-project-title {
+    margin-bottom: 10px;
 }
 
 .color-gallery {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 6px;
+    margin-top: 20px;
 }
 
 .lightbox-trigger {
@@ -363,23 +327,6 @@ summary:focus-visible {
     display: block;
     width: 100%;
     height: auto;
-}
-
-.released-project[open] {
-    display: grid;
-    grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
-    align-items: start;
-    column-gap: clamp(24px, 5vw, 52px);
-}
-
-.released-project[open] .color-summary {
-    grid-column: 1;
-    grid-row: 1;
-}
-
-.released-project[open] .color-gallery {
-    grid-column: 2;
-    grid-row: 1;
 }
 
 /* Colorisation lightbox */
@@ -526,12 +473,8 @@ summary:focus-visible {
         max-width: 560px;
     }
 
-    .released-project[open] {
-        display: block;
-    }
-
-    .released-project[open] .color-gallery {
-        margin-top: 24px;
+    .color-gallery {
+        gap: 4px;
     }
 
     .photo-sequence {
@@ -543,10 +486,6 @@ summary:focus-visible {
     .color-summary {
         flex-direction: column;
         gap: 10px;
-    }
-
-    .color-gallery {
-        grid-template-columns: 1fr;
     }
 
     .lightbox {

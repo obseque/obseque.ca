@@ -1,13 +1,3 @@
-document.querySelectorAll('.released-project').forEach((project) => {
-    const summary = project.querySelector('summary');
-    const updateExpandedState = () => {
-        summary.setAttribute('aria-expanded', String(project.open));
-    };
-
-    project.addEventListener('toggle', updateExpandedState);
-    updateExpandedState();
-});
-
 const lightbox = document.querySelector('#lightbox');
 
 if (lightbox) {
