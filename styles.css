@@ -152,7 +152,7 @@ summary:focus-visible {
     .home-copy {
         display: flex;
         flex-direction: column;
-        transform: translateY(32.28px);
+        transform: translateY(-5.72px);
     }
 
     .home-copy::before {
