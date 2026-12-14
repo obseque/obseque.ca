@@ -148,6 +148,12 @@ summary:focus-visible {
     justify-self: end;
 }
 
+@media (min-width: 701px) {
+    .home-graphic-link {
+        max-width: 230px;
+    }
+}
+
 /* Shared internal-page header */
 .site-header {
     width: min(var(--content-width), calc(100% - 2 * var(--page-margin)));
